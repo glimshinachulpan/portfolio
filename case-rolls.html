@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rolls Management. Дизайн и UX-исследование мобильного приложения для производственных задач и диагностики оборудования.">
+  <title>Rolls Management — Чулпан Воронкова</title>
+  <link rel="stylesheet" href="styles.css?v=61">
+  <link rel="stylesheet" href="case-fintech.css?v=10">
+</head>
+<body class="article-page" id="top">
+  <canvas class="water" aria-hidden="true"></canvas>
+  <a class="article-skip" href="#article">К&nbsp;содержанию</a>
+  <header class="article-header">
+    <a class="article-home" href="index.html" aria-label="Чулпан Воронкова — на главную"><img src="assets/cv-logo.svg" width="72" height="32" alt=""><span>Чулпан Воронкова</span></a>
+    <nav class="hero-nav" aria-label="Основная навигация">
+      <div class="contact-menu" data-contact-menu>
+        <button class="hero-pill contact-toggle" type="button" aria-expanded="false" aria-controls="article-contacts">Контакты</button>
+        <ul class="contact-dropdown" id="article-contacts">
+          <li><a href="https://t.me/chulpanglimshina" target="_blank" rel="noreferrer">Телеграм</a></li>
+          <li><a href="mailto:glimshina99@mail.ru">Почта</a></li>
+          <li><a href="tel:+79996223986">Телефон</a></li>
+        </ul>
+      </div>
+      <a class="hero-pill" href="https://disk.yandex.ru/i/TVpq4m1BDWYpUQ" target="_blank" rel="noopener noreferrer">Резюме</a>
+    </nav>
+  </header>
+
+  <main id="article">
+    <div class="article-intro">
+      <div class="article-intro-copy">
+        <h1>Rolls Management</h1>
+        <p class="article-lead">Цифровой диспетчер производственных задач и диагностики оборудования.</p>
+      </div>
+      <a class="case-more article-figma" href="https://www.figma.com/design/F7eXv8JeySF6Y7jKnMZKBq/Rolls-Management---Mobile---Demo?node-id=0-1&amp;t=WsdYnLDAGAHMZEQD-0" target="_blank" rel="noreferrer">
+        <span class="case-more-label"><span>Макеты в&nbsp;Figma</span></span>
+        <span class="case-more-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+    </div>
+
+    <figure class="article-cover article-cover--screens">
+      <img src="assets/case-rolls-screens.png" width="2820" height="1830" alt="Три экрана Rolls Management: отчёт о валах, меню действий и настройки профиля">
+    </figure>
+
+    <div class="article-layout">
+      <aside class="article-sidebar">
+        <nav class="article-toc" aria-label="На этой странице">
+          <a href="#context">01 О&nbsp;проекте</a>
+          <a href="#problem">02 Проблема</a>
+          <a href="#research">03 Исследование</a>
+          <a href="#findings">04 Инсайты</a>
+          <a href="#flow">05 Сценарии</a>
+          <a href="#solutions">06 Решения</a>
+          <a href="#results">07 Результат</a>
+        </nav>
+      </aside>
+
+      <article class="article-body">
+        <section class="article-section" id="context" aria-labelledby="context-title">
+          <h2 id="context-title">О&nbsp;проекте</h2>
+          <p>Rolls Management — мобильное приложение для&nbsp;управления производственными задачами, диагностики оборудования и контроля работ.</p>
+          <p>Техники выполняют работы и фиксируют результаты осмотров. Инженеры и мастера назначают задачи и проверяют отчёты. Руководители следят за&nbsp;статусами и загрузкой участка.</p>
+        </section>
+
+        <section class="article-section" id="problem" aria-labelledby="problem-title">
+          <h2 id="problem-title">Проблема</h2>
+          <ul>
+            <li>Задачи и результаты хранились на&nbsp;бумаге, в&nbsp;мессенджерах и таблицах. Записи дублировались, детали терялись, историю обслуживания было сложно восстановить.</li>
+            <li>Показания записывали в&nbsp;свободной форме. Это усложняло сравнение данных между&nbsp;сменами и приводило к&nbsp;ошибкам ввода.</li>
+            <li>Инженерам и руководителям было сложно увидеть просрочки, загрузку сотрудников и оборудование, которое требует внимания.</li>
+            <li>На&nbsp;производстве ввод усложняют перчатки и нестабильная связь. Технику нужно быстро сделать запись и вернуться к&nbsp;работе.</li>
+          </ul>
+        </section>
+
+        <section class="article-section" id="research" aria-labelledby="research-title">
+          <h2 id="research-title">Исследование</h2>
+          <p>В&nbsp;исследовании я разобрала мобильные системы обслуживания оборудования (CMMS/EAM): как в&nbsp;них устроены задачи, история обслуживания, чек-листы и отчёты.</p>
+          <p>В&nbsp;интервью и экспертных обсуждениях с&nbsp;представителями 3 ролей выясняла, как они фиксируют работы, каких данных им хватает для&nbsp;отчёта и где чаще всего теряют время или ошибаются. Для&nbsp;руководителей отдельно уточнила, какие показатели помогают управлять загрузкой и простоями.</p>
+        </section>
+
+        <section class="article-section" id="findings" aria-labelledby="findings-title">
+          <h2 id="findings-title">Инсайты</h2>
+          <ul>
+            <li>Технику нужен короткий путь от&nbsp;назначенной задачи до&nbsp;записи результата. Карточка оборудования и история работ должны быть под&nbsp;рукой.</li>
+            <li>Единые поля и проверка значений помогают сопоставлять показания разных смен. Фото показывает состояние узла и помогает проверить работу.</li>
+            <li>Руководителю нужна сводка по&nbsp;загрузке, просрочкам и оборудованию. Детали отдельной задачи можно открыть при&nbsp;необходимости.</li>
+          </ul>
+        </section>
+
+        <section class="article-section" id="flow" aria-labelledby="flow-title">
+          <h2 id="flow-title">Сценарии</h2>
+          <h3>Техник закрывает задачу</h3>
+          <ol class="article-flow">
+            <li><span>01</span>Открывает назначенную задачу и смотрит карточку оборудования.</li>
+            <li><span>02</span>Проводит осмотр и вносит показания в&nbsp;форму диагностики.</li>
+            <li><span>03</span>При&nbsp;необходимости прикрепляет фото и подтверждает выполнение.</li>
+          </ol>
+          <h3>Инженер назначает работу</h3>
+          <p>Создаёт задачу по&nbsp;оборудованию, назначает исполнителя, следит за&nbsp;статусами и проверяет результаты диагностики.</p>
+          <h3>Руководитель проверяет загрузку</h3>
+          <p>На&nbsp;дашборде выбирает период и участок, смотрит загрузку и статусы. При&nbsp;необходимости переходит в&nbsp;список задач или к&nbsp;проблемному оборудованию.</p>
+        </section>
+
+        <section class="article-section" id="solutions" aria-labelledby="solutions-title">
+          <h2 id="solutions-title">Решения</h2>
+          <div class="article-solution">
+            <h3>Стартовый экран под&nbsp;каждую роль</h3>
+            <p>Техник начинает с&nbsp;рабочих действий, инженер управляет задачами, руководитель открывает дашборд со&nbsp;статусами и динамикой загрузки.</p>
+          </div>
+          <div class="article-solution">
+            <h3>Задача от&nbsp;назначения до&nbsp;результата</h3>
+            <p>Создание, назначение и завершение работы связаны в&nbsp;одном сценарии. Карточка показывает статус задачи и хранит результат, в&nbsp;том числе фото состояния оборудования.</p>
+          </div>
+          <div class="article-solution">
+            <h3>Единая форма диагностики</h3>
+            <p>Показания вносятся в&nbsp;стандартные поля. Подсказки объясняют, что указать, а проверка диапазонов помогает заметить ошибку при&nbsp;вводе.</p>
+          </div>
+        </section>
+
+        <section class="article-section" id="results" aria-labelledby="results-title">
+          <h2 id="results-title">Результат</h2>
+          <p>Показатели получены при&nbsp;пилотной проверке сценариев и сравнении с&nbsp;первой версией интерфейса.</p>
+          <dl class="article-results">
+            <div><dt>Время создания задачи, мин:сек</dt><dd><span>3:20</span> → <strong>1:45</strong></dd></div>
+            <div><dt>Время ввода данных диагностики, мин</dt><dd><span>5–6</span> → <strong>3–4</strong></dd></div>
+            <div><dt>Доля ошибок при&nbsp;заполнении формы</dt><dd><span>≈15%</span> → <strong>≈6%</strong></dd></div>
+          </dl>
+          <nav class="article-next-nav" aria-label="Другие проекты">
+            <a class="case-more article-next-button" href="index.html#projects">
+              <span class="case-more-label"><span>К&nbsp;проектам</span></span>
+              <span class="case-more-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </a>
+          </nav>
+        </section>
+      </article>
+    </div>
+  </main>
+  <script src="assets/palette-inline.js"></script>
+  <script src="src/main.js?v=22"></script>
+  <script src="src/hero-menu.js?v=3"></script>
+  <script src="src/case-article.js"></script>
+</body>
+</html>

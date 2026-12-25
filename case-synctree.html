@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Дизайн мобильного приложения Synctree для создания персонального профиля со ссылками и настройкой оформления.">
+  <title>Synctree — Чулпан Воронкова</title>
+  <link rel="stylesheet" href="styles.css?v=61">
+  <link rel="stylesheet" href="case-fintech.css?v=8">
+  <link rel="stylesheet" href="case-synctree.css?v=4">
+</head>
+<body class="article-page" id="top">
+  <canvas class="water" aria-hidden="true"></canvas>
+  <a class="article-skip" href="#article">К&nbsp;содержанию</a>
+  <header class="article-header">
+    <a class="article-home" href="index.html" aria-label="Чулпан Воронкова — на главную"><img src="assets/cv-logo.svg" width="72" height="32" alt=""><span>Чулпан Воронкова</span></a>
+    <nav class="hero-nav" aria-label="Основная навигация">
+      <div class="contact-menu" data-contact-menu>
+        <button class="hero-pill contact-toggle" type="button" aria-expanded="false" aria-controls="article-contacts">Контакты</button>
+        <ul class="contact-dropdown" id="article-contacts">
+          <li><a href="https://t.me/chulpanglimshina" target="_blank" rel="noreferrer">Телеграм</a></li>
+          <li><a href="mailto:glimshina99@mail.ru">Почта</a></li>
+          <li><a href="tel:+79996223986">Телефон</a></li>
+        </ul>
+      </div>
+      <a class="hero-pill" href="https://disk.yandex.ru/i/TVpq4m1BDWYpUQ" target="_blank" rel="noopener noreferrer">Резюме</a>
+    </nav>
+  </header>
+
+  <main id="article">
+    <div class="article-intro">
+      <div class="article-intro-copy">
+        <h1>Synctree — приложение для&nbsp;персональных профилей</h1>
+        <p class="article-lead">Свои ссылки на&nbsp;одной странице, оформление под&nbsp;себя.</p>
+      </div>
+      <div class="synctree-actions">
+        <a class="case-more article-figma" href="https://www.figma.com/design/ntL2LDRFC7peqt5R7p0nPM/Mobile---Demo?node-id=2-3851&amp;p=f&amp;t=yo5WmtvsEkUT9qN9-0" target="_blank" rel="noreferrer">
+          <span class="case-more-label"><span>Макеты в&nbsp;Figma</span></span>
+          <span class="case-more-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+        <a class="case-more article-figma synctree-secondary" href="https://www.figma.com/design/0N4ai6hk0IFSmtQNcUNTg7/DS---Demo?node-id=0-1&amp;p=f&amp;t=ESWlSFCVCNyuGRwJ-0" target="_blank" rel="noreferrer">
+          <span class="case-more-label"><span>Дизайн-система</span></span>
+          <span class="case-more-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+      </div>
+    </div>
+
+    <figure class="article-cover synctree-cover">
+      <img src="assets/case-synctree-screens.png" width="2820" height="1830" alt="Три экрана Synctree: создание имени пользователя, готовый профиль со ссылками и выбор темы оформления">
+    </figure>
+
+    <div class="article-layout">
+      <aside class="article-sidebar">
+        <nav class="article-toc" aria-label="На этой странице">
+          <a href="#context">01 О&nbsp;проекте</a>
+          <a href="#problem">02 Проблема</a>
+          <a href="#solutions">03 Решения</a>
+          <a href="#results">04 Результат</a>
+        </nav>
+      </aside>
+      <article class="article-body">
+        <section class="article-section" id="context" aria-labelledby="context-title">
+          <h2 id="context-title">О&nbsp;проекте</h2>
+          <p>Synctree — мобильное приложение для&nbsp;создания персонального профиля. В&nbsp;нём можно собрать ссылки на&nbsp;соцсети и сайты, выбрать готовую тему или настроить оформление под&nbsp;себя.</p>
+          <p>Приложение разрабатывалось с&nbsp;нуля.</p>
+        </section>
+
+        <section class="article-section" id="problem" aria-labelledby="problem-title">
+          <h2 id="problem-title">Проблема</h2>
+          <p>Первая версия онбординга была перегружена, а добавление ссылок требовало лишних шагов. Настройки аккаунта были разбросаны по&nbsp;интерфейсу, и в&nbsp;оформлении профиля было сложно разобраться.</p>
+        </section>
+
+        <section class="article-section" id="solutions" aria-labelledby="solutions-title">
+          <h2 id="solutions-title">Решения</h2>
+          <div class="article-solution">
+            <h3>Онбординг по&nbsp;шагам</h3>
+            <p>Пользователь видит, на&nbsp;каком шаге находится, а приложение проверяет введённые данные сразу.</p>
+          </div>
+          <div class="article-solution">
+            <h3>Безопасность в&nbsp;одном разделе</h3>
+            <p>Настройки безопасности аккаунта собраны в&nbsp;одном месте.</p>
+          </div>
+          <div class="article-solution">
+            <h3>Управление ссылками из&nbsp;профиля</h3>
+            <p>Ссылки можно добавлять и менять прямо на&nbsp;экране профиля. Оформление настраивается отдельно, в&nbsp;редакторе профиля.</p>
+          </div>
+        </section>
+
+        <section class="article-section" id="results" aria-labelledby="results-title">
+          <h2 id="results-title">Результат</h2>
+          <dl class="article-results">
+            <div><dt>Время до&nbsp;готового профиля</dt><dd><span>3:50</span> → <strong>1:58</strong></dd></div>
+            <div><dt>Шаги до&nbsp;первой публикации профиля</dt><dd><span>10</span> → <strong>6</strong></dd></div>
+            <div><dt>Доля пользователей, завершивших онбординг</dt><dd><span>≈62%</span> → <strong>≈84%</strong></dd></div>
+          </dl>
+          <nav class="synctree-next" aria-label="Другие проекты">
+            <a class="case-more article-next-button" href="case-crm.html">
+              <span class="case-more-label"><span>Следующий проект</span></span>
+              <span class="case-more-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </a>
+          </nav>
+        </section>
+      </article>
+    </div>
+  </main>
+  <script src="assets/palette-inline.js"></script>
+  <script src="src/main.js?v=22"></script>
+  <script src="src/hero-menu.js?v=3"></script>
+  <script src="src/case-article.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+.synctree-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.article-page .synctree-secondary .case-more-label,
+.article-page .synctree-secondary .case-more-arrow {
+  background: rgb(33 27 38 / 7%);
+  color: #211b26;
+}
+
+.article-page .synctree-secondary:not(:focus-visible) .case-more-arrow {
+  background: transparent;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .article-page .synctree-secondary:hover .case-more-arrow {
+    background: rgb(33 27 38 / 7%);
+  }
+}
+
+.synctree-cover img {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.synctree-next {
+  display: flex;
+  justify-content: flex-start;
+}

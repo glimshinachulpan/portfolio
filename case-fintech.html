@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Редизайн финтех-админки 01.tech: 5 интервью, исследование платёжных сценариев и 3 проектных решения.">
+  <title>Финтех-админка — Чулпан Воронкова</title>
+  <link rel="stylesheet" href="styles.css?v=61">
+  <link rel="stylesheet" href="case-fintech.css?v=9">
+</head>
+<body class="article-page" id="top">
+  <canvas class="water" aria-hidden="true"></canvas>
+  <a class="article-skip" href="#article">К&nbsp;содержанию</a>
+  <header class="article-header">
+    <a class="article-home" href="index.html" aria-label="Чулпан Воронкова — на главную"><img src="assets/cv-logo.svg" width="72" height="32" alt=""><span>Чулпан Воронкова</span></a>
+    <nav class="hero-nav" aria-label="Основная навигация">
+      <div class="contact-menu" data-contact-menu>
+        <button class="hero-pill contact-toggle" type="button" aria-expanded="false" aria-controls="article-contacts">Контакты</button>
+        <ul class="contact-dropdown" id="article-contacts">
+          <li><a href="https://t.me/chulpanglimshina" target="_blank" rel="noreferrer">Телеграм</a></li>
+          <li><a href="mailto:glimshina99@mail.ru">Почта</a></li>
+          <li><a href="tel:+79996223986">Телефон</a></li>
+        </ul>
+      </div>
+      <a class="hero-pill" href="https://disk.yandex.ru/i/TVpq4m1BDWYpUQ" target="_blank" rel="noopener noreferrer">Резюме</a>
+    </nav>
+  </header>
+
+  <main id="article">
+    <div class="article-intro">
+      <div class="article-intro-copy">
+        <h1>Финтех-админка<br>для&nbsp;управления платежами</h1>
+        <p class="article-lead">Как сделать сложную конфигурацию платежей понятной: от&nbsp;исследования рабочих сценариев до&nbsp;системы шаблонов, правил и форм.</p>
+      </div>
+      <a class="case-more article-figma" href="https://www.figma.com/design/aukxEqOqDyMbhbz42IW9bD/?node-id=0-1" target="_blank" rel="noreferrer"><span class="case-more-label"><span>Макеты в&nbsp;Figma</span></span><span class="case-more-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    </div>
+
+    <figure class="article-cover">
+      <img src="assets/case-fintech-currencies.png" width="4320" height="2700" alt="Финтех-админка: список валют, поиск и боковая навигация по платёжным настройкам">
+    </figure>
+
+    <div class="article-layout">
+      <aside class="article-sidebar">
+        <nav class="article-toc" aria-label="На этой странице">
+          <a href="#context">01 О&nbsp;проекте</a>
+          <a href="#research">02 Исследование</a>
+          <a href="#findings">03 Инсайты</a>
+          <a href="#flow">04 Сценарий</a>
+          <a href="#solutions">05 Решения</a>
+          <a href="#results">06 Результат</a>
+        </nav>
+      </aside>
+      <article class="article-body">
+        <section class="article-section" id="context" aria-labelledby="context-title">
+          <p class="section-index">О&nbsp;проекте</p>
+          <h2 id="context-title">Вводные</h2>
+          <p>Система управления платёжной инфраструктурой продукта.</p>
+          <p>Проект — редизайн сложной админ-панели с&nbsp;высокой ценой ошибки.</p>
+
+          <h3>Проблема</h3>
+          <p>Сложная логика предикатов и разрозненные формы мешали увидеть конфигурацию целиком. Ошибки в&nbsp;настройках напрямую влияли на&nbsp;оборот: пользователь мог не увидеть нужный платёжный метод или не завершить оплату.</p>
+
+          <h3>Результат</h3>
+          <p>В&nbsp;сравнении сценария до&nbsp;и после&nbsp;редизайна количество действий при&nbsp;добавлении метода сократилось с&nbsp;14 до&nbsp;8, а время настройки сложного метода — с&nbsp;6 мин 30 сек до&nbsp;3 мин 20 сек.</p>
+          <p>Снижение вероятности ошибок и упрощение поддержки платёжной инфраструктуры — ожидаемый эффект после&nbsp;внедрения.</p>
+        </section>
+
+        <section class="article-section" id="research" aria-labelledby="research-title">
+          <p class="section-index">Исследование</p>
+          <h2 id="research-title">Сначала — реальные рабочие сценарии</h2>
+          <p>Чтобы понять, где возникает сложность, я исследовала работу пользователей с&nbsp;административными системами и платёжными настройками.</p>
+          <h3>Что хотела выяснить</h3>
+          <ul>
+            <li>Какие сложности возникают при&nbsp;настройке платёжных методов и связанных параметров.</li>
+            <li>Какие этапы конфигурации вызывают наибольшие трудности.</li>
+            <li>Какие параметры и информация наиболее важны для&nbsp;пользователей.</li>
+            <li>Какие сценарии настройки повторяются чаще всего.</li>
+            <li>Какие элементы интерфейса помогают ориентироваться в&nbsp;административной системе.</li>
+          </ul>
+          <h3>5 интервью с&nbsp;пользователями</h3>
+          <p>Я провела 5 интервью: с&nbsp;продуктовым менеджером, специалистом по&nbsp;платежам, оператором поддержки, бизнес-аналитиком и техническим специалистом.</p>
+          <p>Выясняла, где пользователи затрудняются при&nbsp;настройке методов, какие параметры им важны, что приходится повторять и что помогает ориентироваться в&nbsp;интерфейсе.</p>
+          <h3>4 проблемы пользователей</h3>
+          <ol class="article-observations">
+            <li><h4>Неясно, как условия влияют на&nbsp;доступность метода</h4><p>Методы зависят от&nbsp;большого количества условий. Пользователям сложно понять, как отдельные параметры влияют на&nbsp;итоговое отображение способа оплаты.</p></li>
+            <li><h4>Одинаковые параметры вводят заново</h4><p>В&nbsp;разных сценариях используются одинаковые параметры форм оплаты. Без&nbsp;переиспользования конфигураций время настройки увеличивается.</p></li>
+            <li><h4>Нужные настройки теряются среди&nbsp;остальных</h4><p>Большое количество настроек и отсутствие чёткой структуры перегружают интерфейс и затрудняют поиск.</p></li>
+            <li><h4>Ошибка в&nbsp;настройках может помешать оплате</h4><p>Неверная конфигурация может скрыть нужный платёжный метод или помешать завершить оплату.</p></li>
+          </ol>
+        </section>
+
+        <section class="article-section" id="findings" aria-labelledby="findings-title">
+          <p class="section-index">Инсайты</p>
+          <h2 id="findings-title">От&nbsp;проблем пользователей — к&nbsp;устройству интерфейса</h2>
+          <p>Интервью показали 3 направления для&nbsp;проектирования.</p>
+          <div class="article-finding"><h3>Сделать структуру видимой</h3><p>Администраторы хотят понимать, как отдельные параметры влияют на&nbsp;отображение платёжных методов. Значит, интерфейс должен показывать структуру конфигурации и связи между&nbsp;условиями.</p></div>
+          <div class="article-finding"><h3>Переиспользовать повторяющиеся настройки</h3><p>Параметры форм оплаты часто повторяются. Возможность использовать готовую конфигурацию сокращает повторную работу.</p></div>
+          <div class="article-finding"><h3>Сократить лишние действия</h3><p>Чем больше шагов требуется для&nbsp;настройки метода, тем выше вероятность ошибки. Сценарий должен помогать последовательно собрать и проверить конфигурацию.</p></div>
+        </section>
+
+        <section class="article-section" id="flow" aria-labelledby="flow-title">
+          <p class="section-index">Сценарий</p>
+          <h2 id="flow-title">Как администратор добавляет платёжный метод</h2>
+          <p>В&nbsp;исследовании выделились 3 основных сценария: создание шаблона поля, добавление платёжного метода и создание аннотационного баннера.</p>
+          <p>Сценарий добавления метода стал основой для&nbsp;проектирования структуры интерфейса.</p>
+          <ol class="article-flow">
+            <li><span>01</span>Перейти в&nbsp;раздел платёжных методов</li>
+            <li><span>02</span>Создать новую конфигурацию</li>
+            <li><span>03</span>Настроить параметры метода</li>
+            <li><span>04</span>Добавить условия отображения</li>
+            <li><span>05</span>Настроить форму оплаты</li>
+            <li><span>06</span>Сохранить конфигурацию</li>
+          </ol>
+        </section>
+
+        <section class="article-section" id="solutions" aria-labelledby="solutions-title">
+          <p class="section-index">Решения</p>
+          <h2 id="solutions-title">3 сценария — 1 понятная структура</h2>
+          <p>Редизайн сосредоточен на&nbsp;шаблонах полей, добавлении платёжного метода и настройке баннеров. Администратор должен видеть итоговую логику целиком.</p>
+          <div class="article-solution">
+            <p class="solution-number">01</p><h3>Шаблоны полей</h3>
+            <p>Повторяющиеся настройки форм оплаты собраны в&nbsp;систему шаблонов, которые можно использовать повторно. Логика форм централизована.</p>
+            <p>Это сокращает повторную настройку при&nbsp;добавлении новых платёжных методов.</p>
+          </div>
+          <div class="article-solution">
+            <p class="solution-number">02</p><h3>Структурированная форма настройки метода</h3>
+            <p>Параметры сгруппированы по&nbsp;логическим блокам, а условия отображения представлены как отдельные правила.</p>
+            <p>Такая структура помогает быстрее находить нужный параметр и понимать, как устроена конфигурация метода.</p>
+          </div>
+          <div class="article-solution">
+            <p class="solution-number">03</p><h3>Отдельная настройка аннотационных баннеров</h3>
+            <p>Для&nbsp;управления пользовательскими уведомлениями создана отдельная структурированная форма. Она объединяет параметры баннера и условия его отображения, с&nbsp;валидацией до&nbsp;сохранения.</p>
+          </div>
+          <a class="article-link" href="https://www.figma.com/design/aukxEqOqDyMbhbz42IW9bD/?node-id=0-1" target="_blank" rel="noreferrer">Посмотреть макеты в&nbsp;Figma ↗</a>
+        </section>
+
+        <section class="article-section" id="results" aria-labelledby="results-title">
+          <p class="section-index">Результат</p>
+          <h2 id="results-title">Меньше действий при&nbsp;настройке платежей</h2>
+          <p>Сравнение сценария до&nbsp;и после&nbsp;редизайна:</p>
+          <dl class="article-results">
+            <div><dt>Действия при&nbsp;добавлении метода</dt><dd><span>14</span><span aria-hidden="true"> → </span><strong>8</strong></dd></div>
+            <div><dt>Время настройки сложного метода</dt><dd><span>6:30</span><span aria-hidden="true"> → </span><strong>3:20</strong></dd></div>
+          </dl>
+          <p>В&nbsp;результате проектирования удалось упростить структуру настройки платёжных сценариев, уменьшить когнитивную нагрузку и сделать конфигурацию платёжной инфраструктуры более понятной.</p>
+          <div class="article-outcome">
+          <div>
+          <h3>Ожидаемый эффект после&nbsp;внедрения</h3>
+          <ul><li>Снижение вероятности ошибок при&nbsp;настройке платежей.</li><li>Ускорение работы администраторов.</li><li>Упрощение поддержки платёжной инфраструктуры.</li></ul>
+          </div>
+          <nav class="article-next-nav" aria-label="Другие проекты">
+            <a class="case-more article-next-button" href="case-synctree.html"><span class="case-more-label"><span>Следующий проект</span></span><span class="case-more-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M4 12h16m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+          </nav>
+          </div>
+        </section>
+      </article>
+    </div>
+
+  </main>
+  <script src="assets/palette-inline.js"></script>
+  <script src="src/main.js?v=22"></script>
+  <script src="src/hero-menu.js?v=3"></script>
+  <script src="src/case-article.js"></script>
+</body>
+</html>
